@@ -9,4 +9,6 @@ import java.util.List;
 @RepositoryRestResource(path = "eleves")
 public interface EtudiantRepository extends JpaRepository<Etudiant, Integer> {
     public List<Etudiant> findEtudiantByNom(@Param("n") String nom);
+
+    void deleteById(Integer id);
 }
